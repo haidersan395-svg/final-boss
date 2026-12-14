@@ -1,0 +1,12 @@
+name: FinalBoss
+version: 2.0.0
+main: net.blixsmp.finalboss.FinalBossPlugin
+api-version: '1.21'
+commands:
+  pss:
+    description: Final Boss rooms
+    aliases: [poss]
+    permission: finalboss.admin
+permissions:
+  finalboss.admin:
+    default: op

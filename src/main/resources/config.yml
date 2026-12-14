@@ -1,0 +1,13 @@
+boss:
+  name: "finel Boss"
+  size: 1.3
+  damage: 16
+  hearts: [400, 600, 800]     # قلوب كل طور
+  finisher-min-hearts: 7
+  finisher-max-hearts: 10
+schedule:
+  fight-every-days: 7
+  respawn-after-hours: 24
+curse:
+  every-ticks: 24000          # يوم ماين كرافت
+  return-items-on-death: true # false = الأغراض تروح للأبد
